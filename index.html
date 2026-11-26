@@ -49,7 +49,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css">
 </head>
 
@@ -59,23 +59,22 @@
   <nav class="backdrop-blur-sm p-2 py-4 sm:py-2 sm:p-4 fixed top-4 left-1/2 transform -translate-x-1/2 w-[88%] sm:w-3/4 z-50 border-b border-gray-400 rounded-full bg-gray-50">
     <div class="content-max-width px-2 sm:px-6 flex items-center justify-center sm:justify-around h-full mx-auto relative">
       <ul class="flex flex-wrap justify-center gap-2 sm:gap-4">
-        <!-- Navigation Item -->
+        <!-- Navigation follows the page flow: selected work comes after the hero. -->
+        <li class="group relative">
+          <a href="#projects" class="nav-link flex items-center justify-center gap-2 rounded-full bg-white px-3 py-2 text-xs sm:text-sm text-gray-700 transition duration-200 hover:bg-custom hover:text-white shadow-sm">
+            <i class="fa-solid fa-folder-open"></i><span>Work</span>
+          </a>
+        </li>
+
         <li class="group relative">
           <a href="#about" class="nav-link flex items-center justify-center gap-2 rounded-full bg-white px-3 py-2 text-xs sm:text-sm text-gray-700 transition duration-200 hover:bg-custom hover:text-white shadow-sm">
             <i class="fa-solid fa-user"></i><span>About</span>
           </a>
         </li>
-  
-        <!-- Repeat for other icons -->
+
         <li class="group relative">
           <a href="#services" class="nav-link flex items-center justify-center gap-2 rounded-full bg-white px-3 py-2 text-xs sm:text-sm text-gray-700 transition duration-200 hover:bg-custom hover:text-white shadow-sm">
             <i class="fa-solid fa-screwdriver-wrench"></i><span>Services</span>
-          </a>
-        </li>
-  
-        <li class="group relative">
-          <a href="#projects" class="nav-link flex items-center justify-center gap-2 rounded-full bg-white px-3 py-2 text-xs sm:text-sm text-gray-700 transition duration-200 hover:bg-custom hover:text-white shadow-sm">
-            <i class="fa-solid fa-folder-open"></i><span>Work</span>
           </a>
         </li>
   
@@ -128,73 +127,6 @@
   <div class="hero-footnote content-max-width px-6"><span>Based in India</span><span>Open to selected projects</span></div>
  </section>
 
-
-  <!-- About Section -->
-  <section id="about" class="section-padding bg-white">
-    <div class="content-max-width px-6">
-      <div class="about-intro">
-        <p class="eyebrow mb-5"><span class="eyebrow-dot"></span>Approach</p>
-        <h2 class="about-statement text-gray-900">Clarity is<br><span>the starting point.</span></h2>
-        <p class="about-lede text-gray-700 leading-relaxed">Every project begins with understanding what needs to be solved, who it serves, and what a useful outcome looks like. From there, I shape the details into an experience that is clear, considered, and easy to use.</p>
-      </div>
-
-      <div class="principles-grid mt-14">
-        <article class="principle-card"><span class="principle-index">01</span><h3>Purpose before polish</h3><p>The best interfaces are grounded in a clear purpose. Every decision should help the person using it.</p></article>
-        <article class="principle-card principle-card-featured"><span class="principle-index">02</span><h3>Fit over fashion</h3><p>Tools and patterns should serve the work, not the other way around.</p></article>
-        <article class="principle-card"><span class="principle-index">03</span><h3>Care in the details</h3><p>Good execution is felt in the small things: rhythm, hierarchy, responsiveness, and the moments that make an experience feel natural.</p></article>
-      </div>
-
-      <p class="about-signoff">Clear purpose. Careful decisions. Useful outcomes.</p>
-
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section id="services" class="section-padding section-surface">
-    <div class="content-max-width px-6">
-      <div class="section-heading mb-16">
-        <p class="eyebrow mb-5"><span class="eyebrow-dot"></span>Services</p>
-        <h2 class="text-section-title md:text-5xl font-bold mb-6 text-gray-900">Digital work with a clear purpose.</h2>
-        <p class="text-body text-gray-600 text-sm sm:text-base max-w-2xl">
-          From a first interface to a complete web experience, I help turn direction into something people can use.
-        </p>
-      </div>
-      
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-        <div class="service-card p-8 rounded-xl">
-          <span class="service-index">01</span>
-          <h3 class="text-card-title font-semibold text-custom mb-4">Interface Development</h3>
-          <p class="text-gray-600 leading-relaxed">Translating visual direction into responsive, accessible interfaces with a close eye for rhythm and detail.</p>
-        </div>
-        <div class="service-card p-8 rounded-xl">
-          <span class="service-index">02</span>
-          <h3 class="text-card-title font-semibold text-custom mb-4">Websites & Landing Pages</h3>
-          <p class="text-gray-600 leading-relaxed">Clear, focused websites built around the audience, content, and action that matter.</p>
-        </div>
-        <div class="service-card p-8 rounded-xl">
-          <span class="service-index">03</span>
-          <h3 class="text-card-title font-semibold text-custom mb-4">Frontend Refinement</h3>
-          <p class="text-gray-600 leading-relaxed">Bringing structure and polish to existing interfaces—on the page, across breakpoints, and in the details.</p>
-        </div>
-        <div class="service-card p-8 rounded-xl">
-          <span class="service-index">04</span>
-          <h3 class="text-card-title font-semibold text-custom mb-4">Responsive Experiences</h3>
-          <p class="text-gray-600 leading-relaxed">Designing for continuity across screen sizes, so the experience remains considered wherever it is viewed.</p>
-        </div>
-        <div class="service-card p-8 rounded-xl">
-          <span class="service-index">05</span>
-          <h3 class="text-card-title font-semibold text-custom mb-4">Product Functionality</h3>
-          <p class="text-gray-600 leading-relaxed">Adding the flows, data, and integrations that help a digital product do its work.</p>
-        </div>
-      </div>
-      
-      <div class="text-center">
-        <a href="#contact" class="btn-primary text-white font-medium px-8 py-4 rounded-lg text-base inline-block">
-          Start a conversation
-        </a>
-      </div>
-    </div>
-  </section>
 
   <!-- Case Studies Section -->
 
@@ -443,13 +375,34 @@
     <div class="content-max-width px-8 lg:px-6">
       <div class="section-heading mb-16">
         <p class="eyebrow mb-5"><span class="eyebrow-dot"></span>Selected work</p>
-        <h2 class="text-section-title md:text-5xl font-bold mb-6 text-gray-900">A selection of personal projects.</h2>
+        <h2 class="text-section-title md:text-5xl font-bold mb-6 text-gray-900">A selection of work across products and websites.</h2>
         <p class="text-body text-gray-600 text-sm sm:text-base max-w-2xl">
-          Completed work exploring products, interfaces, and the craft of building for the web.
+          Completed projects spanning web applications, interactions, and a full website revamp.
         </p>
       </div>
 
-      <div class="project-featured-grid">
+      <div class="work-group work-group--client">
+        <p class="work-group-label">Client work</p>
+        <article class="featured-client-project">
+          <div class="featured-client-project__media">
+            <img src="assets/addtech-social-preview.png" alt="Addtech Packaging website homepage preview" loading="lazy">
+          </div>
+          <div class="featured-client-project__body">
+            <p class="project-kicker">Website revamp · Addtech Packaging</p>
+            <h3>Addtech Packaging</h3>
+            <p>A multi-page website for a flexible packaging manufacturer, bringing together product communication, capability storytelling, enquiry flows, and a more considered visual system.</p>
+            <p class="project-tools">HTML · CSS · Vanilla JavaScript · SVG</p>
+            <div class="flex flex-wrap items-center gap-5">
+              <a href="https://www.addtechpackaging.com/" target="_blank" class="text-link text-sm font-medium">View website <span aria-hidden="true">↗</span></a>
+              <a href="assets/addtech-website-revamp-full.mp4" target="_blank" class="text-custom text-sm font-medium hover:underline">Watch walkthrough <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="work-group">
+        <p class="work-group-label">Personal projects</p>
+        <div class="project-featured-grid">
         <article class="featured-project-card">
           <div class="featured-project-image"><img src="assets/booksy.png" alt="Booksy book management web app" loading="lazy"></div>
           <div class="featured-project-body">
@@ -459,6 +412,7 @@
             <p class="project-tools">MERN · Redux · Bootstrap · Google OAuth</p>
             <div class="flex flex-wrap items-center gap-5">
               <a href="https://booksy-shelf.netlify.app/" target="_blank" class="text-link text-sm font-medium">View project <span aria-hidden="true">↗</span></a>
+              <a href="https://lnkd.in/p/dGc7Z7Jf" target="_blank" class="text-custom text-sm font-medium hover:underline">Watch walkthrough <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/m3ghnaa/booksy" target="_blank" class="text-custom text-sm font-medium hover:underline">View code <span aria-hidden="true">↗</span></a>
             </div>
           </div>
@@ -491,6 +445,7 @@
             </div>
           </div>
         </article>
+        </div>
       </div>
 
       <!-- Additional experiments retained in source for future use -->
@@ -606,6 +561,73 @@
     </div>
   </section>
 
+  <!-- About Section -->
+  <section id="about" class="section-padding bg-white">
+    <div class="content-max-width px-6">
+      <div class="about-intro">
+        <p class="eyebrow mb-5"><span class="eyebrow-dot"></span>Approach</p>
+        <h2 class="about-statement text-gray-900">Clarity is<br><span>the starting point.</span></h2>
+        <p class="about-lede text-gray-700 leading-relaxed">Every project begins with understanding what needs to be solved, who it serves, and what a useful outcome looks like. From there, I shape the details into an experience that is clear, considered, and easy to use.</p>
+      </div>
+
+      <div class="principles-grid mt-14">
+        <article class="principle-card"><span class="principle-index">01</span><h3>Purpose before polish</h3><p>The best interfaces are grounded in a clear purpose. Every decision should help the person using it.</p></article>
+        <article class="principle-card principle-card-featured"><span class="principle-index">02</span><h3>Fit over fashion</h3><p>Tools and patterns should serve the work, not the other way around.</p></article>
+        <article class="principle-card"><span class="principle-index">03</span><h3>Care in the details</h3><p>Good execution is felt in the small things: rhythm, hierarchy, responsiveness, and the moments that make an experience feel natural.</p></article>
+      </div>
+
+      <p class="about-signoff">Clear purpose. Careful decisions. Useful outcomes.</p>
+
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section-padding section-surface">
+    <div class="content-max-width px-6">
+      <div class="section-heading mb-16">
+        <p class="eyebrow mb-5"><span class="eyebrow-dot"></span>Services</p>
+        <h2 class="text-section-title md:text-5xl font-bold mb-6 text-gray-900">Digital work with a clear purpose.</h2>
+        <p class="text-body text-gray-600 text-sm sm:text-base max-w-2xl">
+          From a first interface to a complete web experience, I help turn direction into something people can use.
+        </p>
+      </div>
+
+      <div class="services-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+        <div class="service-card p-8 rounded-xl">
+          <span class="service-index">01</span>
+          <h3 class="text-card-title font-semibold text-custom mb-4">Interface Development</h3>
+          <p class="text-gray-600 leading-relaxed">Translating visual direction into responsive, accessible interfaces with a close eye for rhythm and detail.</p>
+        </div>
+        <div class="service-card p-8 rounded-xl">
+          <span class="service-index">02</span>
+          <h3 class="text-card-title font-semibold text-custom mb-4">Websites & Landing Pages</h3>
+          <p class="text-gray-600 leading-relaxed">Clear, focused websites built around the audience, content, and action that matter.</p>
+        </div>
+        <div class="service-card p-8 rounded-xl">
+          <span class="service-index">03</span>
+          <h3 class="text-card-title font-semibold text-custom mb-4">Frontend Refinement</h3>
+          <p class="text-gray-600 leading-relaxed">Bringing structure and polish to existing interfaces—on the page, across breakpoints, and in the details.</p>
+        </div>
+        <div class="service-card p-8 rounded-xl">
+          <span class="service-index">04</span>
+          <h3 class="text-card-title font-semibold text-custom mb-4">Responsive Experiences</h3>
+          <p class="text-gray-600 leading-relaxed">Designing for continuity across screen sizes, so the experience remains considered wherever it is viewed.</p>
+        </div>
+        <div class="service-card p-8 rounded-xl">
+          <span class="service-index">05</span>
+          <h3 class="text-card-title font-semibold text-custom mb-4">Product Functionality</h3>
+          <p class="text-gray-600 leading-relaxed">Adding the flows, data, and integrations that help a digital product do its work.</p>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="#contact" class="btn-primary text-white font-medium px-8 py-4 rounded-lg text-base inline-block">
+          Start a conversation
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- Blog Section -->
 <section id="blog" class="section-padding section-surface">
   <div class="content-max-width px-4 sm:px-6">
@@ -691,7 +713,7 @@
 
     const navLinks = document.querySelectorAll('.nav-link');
 
-  window.addEventListener('scroll', () => {
+  function updateActiveNav() {
     const scrollPos = window.scrollY + 100; // 100 for slight offset
     const isAtPageEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8;
 
@@ -702,15 +724,13 @@
     const isInSection = section && section.offsetTop <= scrollPos && section.offsetTop + section.offsetHeight > scrollPos;
     const isActive = isContactAtPageEnd || (!isAtPageEnd && isInSection);
 
-    if (isActive) {
-      link.classList.add('bg-[#A7C4BC]', 'text-white');
-      link.classList.remove('bg-white', 'text-gray-700');
-    } else {
-      link.classList.remove('bg-[#A7C4BC]', 'text-white');
-      link.classList.add('bg-white', 'text-gray-700');
-    }
+    link.classList.toggle('nav-link--active', isActive);
   });
-});
+  }
+
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  window.addEventListener('resize', updateActiveNav);
+  updateActiveNav();
   </script>
 </body>
 </html>
